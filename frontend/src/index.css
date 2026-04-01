@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: dark; }
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+body {
+  background: #080C14;
+  color: #E2E8F4;
+  font-family: 'DM Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Thin custom scrollbar */
+::-webkit-scrollbar        { width: 3px; }
+::-webkit-scrollbar-track  { background: transparent; }
+::-webkit-scrollbar-thumb  { background: #1C2840; border-radius: 2px; }
+::-webkit-scrollbar-thumb:hover { background: #2E4066; }
+
+/* Gem blue glow utility */
+.glow-gem {
+  box-shadow: 0 0 0 1px rgba(79,142,247,0.3), 0 0 20px rgba(79,142,247,0.15);
+}
+
+/* Shimmer gradient for loading states */
+.shimmer-text {
+  background: linear-gradient(90deg, #4F8EF7 0%, #7BB3FF 40%, #4F8EF7 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shimmer 2s linear infinite;
+}
